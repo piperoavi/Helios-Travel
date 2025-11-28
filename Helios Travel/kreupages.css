@@ -1,0 +1,231 @@
+@import url("https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+
+* {
+  font-family: "Open Sans", serif;
+  font-weight: 500;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*Menu*/
+
+.menuul {
+  position: relative;
+  margin-bottom: 300px;
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  color: #eae2b7;
+  padding-right: 100px;
+}
+
+.logodiv {
+  width: 100px;
+  height: 100px;
+  overflow: hidden;
+  position: relative;
+  margin-left: 25px;
+  margin-top: 10px;
+}
+
+.logodiv img {
+  width: 100%;
+}
+
+.menudiv {
+  background-color: rgb(254, 254, 245);
+  height: 100px;
+  padding: 5px;
+}
+
+.menuli a {
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+.menuul li a {
+  display: block;
+  color: #003049;
+  padding: 16px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-weight: 650;
+}
+
+li a:hover {
+  color: #f77f00;
+}
+
+/*Header*/
+
+.fotoemadhe {
+  height: 50vh;
+  position: relative;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+}
+
+.titull {
+  position: absolute;
+  bottom: 0; /* Positions the div at the bottom */
+  width: 100%; /* Makes it span the full width of the parent */
+  background-color: rgba(234, 226, 183, 0.7);
+  padding: 10px; /* Adds padding inside the div for better appearance */
+  text-align: center; /* Centers the text inside */
+}
+
+.titull h1 {
+  color: #333;
+}
+
+/*Informacioni*/
+
+.sektoriinfofoto {
+  display: flex;
+  flex-direction: row;
+  padding: 50px;
+}
+
+.container {
+  width: 90%;
+}
+
+.sektorifotove {
+  width: 50%;
+}
+
+.informacion {
+  margin-right: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.informacion ul,
+.informacion ol {
+  padding-left: 30px; /* Moves bullet points and numbers to the right */
+}
+
+.informacion p,
+li {
+  color: #333;
+}
+
+.informacion b {
+  display: block;
+  margin-bottom: 1px; /* Separates bolded titles from text */
+  font-weight: bold;
+}
+.sektorifotove {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.sektorifotove img {
+  width: 100%;
+}
+
+.buton button {
+  background-color: transparent;
+  border: 2px solid #f77f00;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 16px;
+  color: #f77f00;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.buton button:hover {
+  background-color: #f77f00;
+  border: 2px solid #f77f00;
+  color: white;
+}
+
+/* footer */
+
+.footer {
+  background-color: #003049;
+  color: #eae2b7;
+  padding: 100px 20px 10px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.footer .container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sector1 {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 150px;
+}
+
+.logo {
+  width: 35%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.menufooter,
+.kontaktfooter {
+  margin-bottom: 20px;
+  margin-right: 100px;
+}
+
+.titullmenu h3,
+.titullkontakt h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.menuitems,
+.kontaktitems {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: #eae2b7;
+}
+
+.menuitems li,
+.kontaktitems li {
+  margin-bottom: 10px;
+}
+
+.menuitems li a,
+.kontaktitems li {
+  text-decoration: none;
+  color: #eae2b7;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.menuitems li a:hover,
+.kontaktitems li a:hover {
+  color: #f77f00;
+}
+
+.kontaktitems li img {
+  width: 25px;
+  margin-right: 10px;
+}
+
+.sector2 {
+  text-align: center;
+  font-size: 16px;
+  color: rgb(234, 226, 183);
+  border-top: 1px solid #eae2b7;
+  padding-top: 10px;
+  margin-top: -15px;
+}

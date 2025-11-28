@@ -1,0 +1,579 @@
+@import url("https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+
+* {
+  font-family: "Open Sans", serif;
+  font-weight: 500;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*Menu*/
+
+.menuul {
+  position: relative;
+  margin-bottom: 300px;
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  color: #eae2b7;
+  padding-right: 100px;
+}
+
+.logodiv {
+  width: 100px;
+  height: 100px;
+  overflow: hidden;
+  position: relative;
+  margin-left: 25px;
+  margin-top: 10px;
+}
+
+.logodiv img {
+  width: 100%;
+}
+
+.menudiv {
+  background-color: rgb(254, 254, 245);
+  height: 100px;
+  padding: 5px;
+}
+
+.menuli a {
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+.menuul li a {
+  display: block;
+  color: #003049;
+  padding: 16px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-weight: 650;
+}
+
+li a:hover {
+  color: #f77f00;
+}
+
+/* Sektori i fotos*/
+
+.paketa {
+  position: absolute;
+  top: 70%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #eae2b7;
+  background-color: rgba(255, 255, 255, 0.3);
+  padding: 20px;
+  border-radius: 10px;
+  width: 50%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.titull {
+  font-size: 29px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.butoni button {
+  background-color: transparent;
+  border: 2px solid #eae2b7;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 16px;
+  color: #eae2b7;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.butoni button:hover {
+  background-color: #f77f00;
+  border: 2px solid #f77f00;
+  color: white;
+}
+
+/*paketa pushimesh */
+
+.container {
+  width: 90%;
+  margin: auto;
+  height: 65vh;
+}
+
+.titull1 {
+  position: relative;
+  text-align: center;
+  color: #003049;
+}
+
+.titull1 h2 {
+  padding-bottom: 25px;
+}
+
+.paketapushime {
+  position: relative;
+  top: 90px;
+}
+
+.grid {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+}
+
+.zgjidh {
+  width: 25%;
+  padding: 5px;
+}
+
+.zgjidh img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.vend {
+  position: relative;
+  top: -80px;
+}
+
+.vend button {
+  background-color: rgba(234, 226, 183, 0.7);
+  padding: 5px 10px;
+  border: 0px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.vend button:hover {
+  background-color: #f77f00;
+  color: #eae2b7;
+}
+
+.date {
+  position: relative;
+  top: -75px;
+  color: #eae2b7;
+}
+
+/* pse ne*/
+
+.psene {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 20px;
+}
+
+.container {
+  display: flex;
+}
+
+.fotoja {
+  position: relative;
+  padding-left: 50px;
+
+  flex: 1;
+}
+
+.fotoja img {
+  width: 75%;
+  border-radius: 10px;
+}
+
+.numri1,
+.numri2 {
+  position: absolute;
+  background: white;
+  color: #ff4444;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.numri1 {
+  top: 40px;
+  left: 20px;
+}
+
+.numri2 {
+  bottom: 50px;
+  left: 350px;
+}
+
+.info {
+  flex: 1;
+  padding: 20px 40px;
+}
+
+.info .titull2 {
+  margin-bottom: 20px;
+}
+
+.info .titull2 h2 {
+  font-size: 28px;
+  color: #333;
+}
+
+.info .paragraf {
+  margin-bottom: 20px;
+}
+
+.info .paragraf p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.info .buton button {
+  background-color: #f77f00;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.info .buton button:hover {
+  background-color: #003049;
+}
+
+.info .titull2 h2 span {
+  color: #f77f00;
+}
+
+/* sherbimet tona*/
+
+.sherbimettona {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 40px;
+  padding: 40px;
+}
+
+.sherbimet {
+  width: 50%;
+}
+
+.sherbim {
+  display: flex;
+  align-items: center;
+  padding: 30px 0;
+}
+
+.ikona img {
+  width: 50px;
+  height: 50px;
+}
+
+.fotosherbimi {
+  width: 50%;
+  text-align: right;
+}
+
+.foto2 img {
+  width: 90%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.titullsherbim {
+  color: #333;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.titullsherbim h2 {
+  font-size: 28px;
+}
+
+.titullsherbim span {
+  color: #f77f00;
+}
+
+.emrisherbimit {
+  padding-left: 20px;
+}
+
+.emrisherbimit p {
+  color: #666;
+}
+
+.sherbimet h3 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #666;
+}
+
+/* mundesi ekskluzive */
+.mundesite {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.mundesiekskluzive {
+  margin-top: 20px;
+  height: 50vh;
+}
+
+.mundesi {
+  width: 45%;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  margin-top: 60px;
+  height: 90vh;
+}
+
+.foto {
+  width: 100%;
+}
+
+.foto img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.titullmundesi {
+  position: relative;
+  text-align: center;
+  font-weight: bold;
+}
+
+.titullmundesi span {
+  color: #f77f00;
+}
+
+.titullmundesi h2 {
+  font-size: 28px;
+}
+
+.nisja {
+  color: #ff4444;
+  font-size: small;
+  padding: 5px;
+}
+
+.emer {
+  color: #003049;
+  font-size: 30px;
+  font-weight: bold;
+  padding: 5px;
+}
+
+.detaje {
+  color: #666;
+  font-size: smaller;
+  padding: 5px;
+}
+
+.cmimi {
+  color: #ff4444;
+  font-size: 30px;
+  padding: 5px;
+}
+
+.meteper {
+  margin-top: -30px;
+  margin-left: 440px;
+}
+
+.meteper button {
+  background-color: transparent;
+  cursor: pointer;
+  border: none;
+  color: #666;
+}
+
+.tekst {
+  justify-content: space-between;
+}
+
+.mundesiekskluzive .container {
+  display: flex;
+  flex-direction: column;
+}
+
+.tegjithabuton {
+  margin-top: 50px;
+}
+
+.tegjithabuton button {
+  margin-left: 45.5%;
+  background-color: #f77f00;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.tegjithabuton button:hover {
+  background-color: #003049;
+}
+
+/* deshmi */
+
+.deshmiklientesh {
+  display: flex;
+  flex-direction: row;
+  margin-top: 500px;
+}
+
+.deshmi {
+  width: 30%;
+  background-color: white;
+  position: relative;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  align-items: center;
+}
+
+.deshmite {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.deshmiklientesh .container {
+  display: flex;
+  flex-direction: column;
+  height: 90vh;
+}
+
+.titulldeshmi {
+  position: relative;
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 60px;
+  margin-top: 30px;
+}
+
+.titulldeshmi span {
+  color: #f77f00;
+}
+
+.person {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  color: #333;
+}
+
+.yjet {
+  width: 25%;
+}
+
+.yjet img {
+  width: 100%;
+}
+
+.person,
+.review {
+  padding: 20px 40px;
+}
+
+.yjet {
+  margin-left: 40px;
+}
+
+.review {
+  color: #666;
+}
+/* footer */
+
+.footer {
+  background-color: #003049;
+  color: #eae2b7;
+  padding: 100px 20px 10px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.footer .container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sector1 {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 150px;
+}
+
+.logo {
+  width: 35%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.menufooter,
+.kontaktfooter {
+  margin-bottom: 20px;
+  margin-right: 100px;
+}
+
+.titullmenu h3,
+.titullkontakt h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.menuitems,
+.kontaktitems {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menuitems li,
+.kontaktitems li {
+  margin-bottom: 10px;
+}
+
+.menuitems li a,
+.kontaktitems li {
+  text-decoration: none;
+  color: #eae2b7;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.menuitems li a:hover {
+  color: #f77f00;
+}
+
+.kontaktitems li img {
+  width: 25px;
+  margin-right: 10px;
+}
+
+.sector2 {
+  text-align: center;
+  font-size: 16px;
+  color: rgb(234, 226, 183);
+  border-top: 1px solid #eae2b7;
+  padding-top: 10px;
+  margin-top: -15px;
+}
